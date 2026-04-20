@@ -1,0 +1,38 @@
+.invoice-table-row {
+  height: 48px;
+  border-bottom: 1px solid var(--table-row-border);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.invoice-table-row:hover {
+  background-color: var(--table-row-hover);
+}
+
+.invoice-table-row td {
+  padding: 0 16px;
+  font-size: 14px;
+  color: var(--text-body);
+  white-space: nowrap;
+}
+
+.invoice-table-row .amount-cell {
+  font-weight: 500;
+  color: var(--text-heading);
+}
+
+.invoice-table-row:last-child {
+  border-bottom: none;
+}
+
+.row-invoice-no {
+  font-weight: 500;
+}
+
+.row-client {
+  color: var(--text-heading) !important;
+}
+
+.row-date {
+  color: var(--text-muted) !important;
+}
